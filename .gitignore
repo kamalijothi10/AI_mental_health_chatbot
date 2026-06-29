@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.vscode/
+temp_audio/
+tmp_audio/
+*.pyc
+.env
