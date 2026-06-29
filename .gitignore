@@ -5,3 +5,4 @@ temp_audio/
 tmp_audio/
 *.pyc
 .env
+*.db
